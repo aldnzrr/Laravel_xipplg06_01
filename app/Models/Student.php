@@ -11,8 +11,8 @@ class Student extends Model
 
     protected $fillable = [
         'nis',
-        'nama lengkap',
-        'jenis kelamin',
+        'nama_lengkap',
+        'jenis_kelamin',
         'nisn',
     ];
 }
